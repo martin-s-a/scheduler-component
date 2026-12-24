@@ -1,3 +1,4 @@
+# Modified by Minordomo, 2026: the run store is loaded, and dropped with a schedule or the integration
 """The Scheduler Integration."""
 import logging
 import voluptuous as vol

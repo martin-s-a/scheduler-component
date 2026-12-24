@@ -1,5 +1,15 @@
 # scheduler-component
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/hacs/integration)
+
+## Changes in this fork
+
+This is Minordomo's fork of [scheduler-component](https://github.com/nielsfaber/scheduler-component), based on v3.3.9 and released as `3.3.9-minordomo.N`. scheduler-component is licensed under the Apache License 2.0 ([LICENSE](LICENSE)), and so are these changes. Minordomo changed:
+
+- **Sun-relative times are computed for the date being scheduled**, so a timeslot at sunrise or sunset is right across a DST change and after a polar night (nielsfaber/scheduler-component#586).
+- **A timeslot that already ran is not run again when its entity is created**: at start-up, after a power cut or a crash, and on a reload. Each schedule stores which timeslot instance it ran and for which entities; only those that have not run in the current instance start. Edits and turning a schedule on still run the current timeslot at once.
+
+Each file the fork changed says so in its first line.
+
 ## Introduction
 This is a custom component for Home Assistant, that is used for controlling your existing devices based on time.
 It works nicely together with the [Lovelace scheduler card](https://github.com/nielsfaber/scheduler-card).

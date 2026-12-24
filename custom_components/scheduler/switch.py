@@ -1,3 +1,4 @@
+# Modified by Minordomo, 2026: a timeslot that already ran is not run again when its entity is created
 """Initialization of Scheduler switch platform."""
 import copy
 import datetime

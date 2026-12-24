@@ -1,3 +1,4 @@
+# Modified by Minordomo, 2026: queues that already ran are skipped, and each is recorded before its first action
 import logging
 
 from homeassistant.core import (

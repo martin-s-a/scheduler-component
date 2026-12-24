@@ -1,3 +1,4 @@
+# Modified by Minordomo, 2026: sun-relative times computed for the date being scheduled; the start of the current timeslot instance
 import logging
 import datetime
 
